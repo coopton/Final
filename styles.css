@@ -126,7 +126,7 @@ footer {
   line-height: 1.3;
 }
 
- .inquire h1{
+.inquire h1 {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   padding-left: 1.5rem;
   font-size: 300%;
@@ -161,8 +161,9 @@ footer {
 }
 
 .inquire {
-font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
+
 .inquire main {
   font-size: 140%;
 }
@@ -170,7 +171,59 @@ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 .about main {
   font-size: 140%;
 }
-  
-form input{
-font-size: 100%
+
+.inquire p {
+  text-align: center;
+  margin: 1rem;
+  margin-top: 2rem;
+
+}
+
+.form button {
+  color: black;
+  background-color: rgb(137, 148, 161);
+  border-radius: 1rem;
+  border: outset 2px black;
+  font-size: 100%;
+  letter-spacing: 2px;
+  font-weight: bolder;
+  padding: 0.3rem;
+  margin: 2rem;
+}
+
+input {
+  display: flex;
+  padding: 1rem;
+  margin: 1.5rem;
+  background-color: rgb(137, 148, 161);
+  border: 2px outset black;
+  border-radius: 1rem;
+}
+
+.form textarea {
+  background-color: rgb(137, 148, 161);
+  padding: 1.5rem;
+  margin: 1.5rem;
+  border: 2px outset black;
+  border-radius: 1rem;
+
+}
+
+input::placeholder {
+  color: black;
+  font-size: 120%;
+}
+
+textarea::placeholder {
+  color: black;
+  font-size: 130%;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+button:hover {
+  background-color: grey;
+  box-shadow: 2px 2px 15px black;
 }
