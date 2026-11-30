@@ -143,6 +143,15 @@ footer {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
+.about main {
+  line-height: 1.5;
+  padding: 2.5rem;
+}
+
+a:hover {
+  color: grey;
+}
+
 .about h1 {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   padding-left: 1.5rem;
@@ -158,8 +167,7 @@ footer {
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   text-align: center;
   margin: 2rem 2rem 0 2rem;
-  background-color: black;
-  color: white;
+  color: black;
   padding: 1.5rem;
   border-radius: 2rem;
 }
@@ -195,9 +203,7 @@ footer {
   margin: 2rem;
 }
 
-.form text {
-  color: white;
-}
+
 
 input {
   display: flex;
@@ -206,6 +212,7 @@ input {
   background-color: black;
   border: 4px outset black;
   border-radius: 1rem;
+  color: white;
 }
 
 .form textarea {
@@ -214,7 +221,7 @@ input {
   margin: 1.5rem;
   border: 4px outset grey;
   border-radius: 1rem;
-
+  color: white;
 }
 
 input::placeholder {
@@ -235,3 +242,17 @@ button:hover {
   background-color: grey;
   box-shadow: 2px 2px 15px black;
 }
+
+@media (max-width: 499px) {
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .index main {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .about main {
+    line-height: 1.8;
+  }
+} 
