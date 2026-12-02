@@ -6,7 +6,6 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1rem;
-
 }
 
 .content img,
@@ -14,6 +13,7 @@
   max-width: 100%;
   object-fit: contain;
   /* border: 5px solid black; */
+  border-radius: .5rem;
 }
 
 .content figcaption {
